@@ -1,0 +1,78 @@
+:root {
+    --primary-color: royalblue;
+    --primary-hover-color: dodgerblue;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(244, 218, 170);
+}
+
+.content {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    background-color: rgb(248, 227, 150);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.content h1 {
+    color: royalblue;
+}
+
+.content h4 {
+    color: black;
+}
+
+.content table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+.content table th,
+.content table td {
+    padding: 20px;
+    border: 1px solid #0b0b0b;
+}
+
+.content table th {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.content a {
+    display: inline-block;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 20px;
+    background-color: var(--primary-color);
+    color: #fff;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.content a:hover {
+    background-color: var(--primary-hover-color);
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    border: solid 1px;
+    border-radius: 5px;
+}
+
+#btn_add {
+    background-color: rgb(5, 84, 5);
+    color: #fff;
+    cursor: pointer;
+}
+
+#btn_add:hover {
+    background-color: darkgreen;
+}
